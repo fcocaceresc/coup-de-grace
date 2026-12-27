@@ -7,7 +7,9 @@ authors = [
     { name = "Francisco", email = "f.caceres04@ufromail.cl" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "python-dotenv>=1.2.5",
+]
 
 [project.scripts]
 coup-de-grace = "coup_de_grace:main"

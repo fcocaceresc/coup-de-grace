@@ -8,5 +8,8 @@
     "neo4j:7474",
     "neo4j:7687"
   ],
-  "postCreateCommand": "uv sync --locked"
+  "postCreateCommand": "uv sync --locked",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  }
 }

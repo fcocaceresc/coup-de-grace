@@ -1,20 +1,12 @@
 import geopandas as gpd
-import pandas as pd
 
 from coup_de_grace.schools.field_mapper import FIELDS
 from coup_de_grace.schools.mongo.repository import Repository
+from coup_de_grace.shared.etl import is_missing
 
 
 def extract(path):
     return gpd.read_file(path).to_crs(4326)
-
-
-def is_missing(value):
-    if pd.isna(value):
-        return True
-    if isinstance(value, str):
-        return value.strip() == ""
-    return False
 
 
 def convert(value, kind):

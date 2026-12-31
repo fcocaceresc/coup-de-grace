@@ -9,7 +9,11 @@ authors = [
 requires-python = ">=3.15"
 dependencies = [
     "geopandas>=1.2.1",
+    "ipykernel>=7.4.0",
+    "kaleido>=1.5.2",
+    "nbformat>=5.11.1",
     "neo4j>=6.4.1",
+    "plotly>=7.3.0",
     "pymongo>=4.20.3",
     "python-dotenv>=1.2.5",
 ]
